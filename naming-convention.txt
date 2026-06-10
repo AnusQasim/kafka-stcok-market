@@ -1,0 +1,2 @@
+ec2-stockmarket-kafka-realtime-us-east1-aq
+kp-stockmarket-kafka-realtime-us-east1-aq
